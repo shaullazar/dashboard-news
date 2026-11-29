@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:19:58.091474+00:00",
+  "updated": "2026-11-29T02:15:19.143739+00:00",
   "colombia": [
     {
       "title": "Armed group attack highlights energy vulnerability in rural Colombia",
@@ -64,6 +64,24 @@
   ],
   "mexico": [
     {
+      "title": "Usuarios reportan fallas en el servicio de Totalplay",
+      "link": "https://expansion.mx/tecnologia/2026/11/28/usuarios-reportan-fallas-en-el-servicio-de-totalplay",
+      "source": "Expansion MX",
+      "pub": "Sat, 28 Nov 2026 22:13:48 GMT"
+    },
+    {
+      "title": "Cinépolis lanzó promoción de palomitas y usuarios llevaron hasta un tinaco a la dulcería para aprovecharla",
+      "link": "https://expansion.mx/mercadotecnia/2026/11/28/cinepolis-promocion-palomitas-trae-tu-canasta",
+      "source": "Expansion MX",
+      "pub": "Sat, 28 Nov 2026 18:30:15 GMT"
+    },
+    {
+      "title": "Me llevé la Huawei MatePad Pro de viaje y descubrí qué le falta para reemplazar una laptop",
+      "link": "https://expansion.mx/tecnologia/2026/11/28/huawei-matepad-pro-12-resena-ventajas-desventajas",
+      "source": "Expansion MX",
+      "pub": "Sat, 28 Nov 2026 13:00:33 GMT"
+    },
+    {
       "title": "Hacienda cobrará 6.70 pesos de IEPS a gasolina Magna; va por su segunda semana sin subsidio",
       "link": "https://expansion.mx/economia/2026/11/27/gasolina-magna-premium-diesel-hacienda-subsidio-ieps",
       "source": "Expansion MX",
@@ -104,24 +122,6 @@
       "link": "https://expansion.mx/tendencias/2026/11/27/por-que-no-vuelve-a-nevar-en-cdmx-nevada-1967",
       "source": "Expansion MX",
       "pub": "Fri, 27 Nov 2026 19:27:37 GMT"
-    },
-    {
-      "title": "Tendencias globales que perfilan el futuro de las inversiones en México",
-      "link": "https://expansion.mx/economia/2026/11/27/tendencias-globales-que-perfilan-el-futuro-de-las-inversiones-en-mexico",
-      "source": "Expansion MX",
-      "pub": "Fri, 27 Nov 2026 19:14:44 GMT"
-    },
-    {
-      "title": "El Diario íntimo del papa Francisco sale a la venta: dónde comprar el libro desde México",
-      "link": "https://expansion.mx/tendencias/2026/11/27/diario-papa-francisco-donde-comprar-mexico",
-      "source": "Expansion MX",
-      "pub": "Fri, 27 Nov 2026 19:05:33 GMT"
-    },
-    {
-      "title": "Nu bajará los rendimientos de sus cajitas en diciembre, pero hay una forma de conservar el 13%",
-      "link": "https://expansion.mx/economia/2026/11/27/nu-bajara-rendimientos-cajitas-diciembre",
-      "source": "Expansion MX",
-      "pub": "Fri, 27 Nov 2026 19:02:45 GMT"
     }
   ]
 }
