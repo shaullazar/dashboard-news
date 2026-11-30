@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:50:04.984120+00:00",
+  "updated": "2026-11-30T09:05:53.322455+00:00",
   "colombia": [
     {
       "title": "Armed group attack highlights energy vulnerability in rural Colombia",
@@ -64,6 +64,30 @@
   ],
   "mexico": [
     {
+      "title": "España tendrá un gobierno de derecha y extrema derecha por primera vez en medio siglo",
+      "link": "https://expansion.mx/mundo/2026/11/29/espana-gobierno-de-derecha-extrema-derecha-primera-vez",
+      "source": "Expansion MX",
+      "pub": "Sun, 29 Nov 2026 22:06:41 GMT"
+    },
+    {
+      "title": "SAT sorteará millones de pesos entre consumidores que participaron en El Buen Fin 2026",
+      "link": "https://expansion.mx/finanzas-personales/2026/11/29/sat-sorteara-millones-de-pesos-el-buen-fin-2026",
+      "source": "Expansion MX",
+      "pub": "Sun, 29 Nov 2026 21:45:08 GMT"
+    },
+    {
+      "title": "Antes de comprar tus regalos en línea, esta es la estafa que 57% de los mexicanos ya vio o vivió",
+      "link": "https://expansion.mx/tecnologia/2026/11/29/comprar-regalos-en-linea-estafa-57-mexicanos-ya-vivio",
+      "source": "Expansion MX",
+      "pub": "Sun, 29 Nov 2026 20:08:57 GMT"
+    },
+    {
+      "title": "¿Dónde ver la Premier League en México? Horarios, días y partidos que podrás disfrutar esta semana",
+      "link": "https://expansion.mx/tendencias/2026/11/29/donde-ver-la-premier-league-mexico-horarios-dias-partidos",
+      "source": "Expansion MX",
+      "pub": "Sun, 29 Nov 2026 18:24:49 GMT"
+    },
+    {
       "title": "Usuarios reportan fallas en el servicio de Totalplay",
       "link": "https://expansion.mx/tecnologia/2026/11/28/usuarios-reportan-fallas-en-el-servicio-de-totalplay",
       "source": "Expansion MX",
@@ -98,30 +122,6 @@
       "link": "https://expansion.mx/finanzas-personales/2026/11/27/afore-ahorros-70-anos-como-recuperar-dinero-imss",
       "source": "Expansion MX",
       "pub": "Fri, 27 Nov 2026 23:05:46 GMT"
-    },
-    {
-      "title": "El campo mexicano quiere evitar una guerra comercial si EU limita la fresa",
-      "link": "https://expansion.mx/economia/2026/11/27/campo-mexicano-guerra-comercial-si-eu-limita-fresa",
-      "source": "Expansion MX",
-      "pub": "Fri, 27 Nov 2026 21:08:39 GMT"
-    },
-    {
-      "title": "Más vigilancia y menos tiempos de espera motivan a Hacienda a eliminar el efectivo en gasolineras y casetas",
-      "link": "https://expansion.mx/economia/2026/11/27/motivos-hacienda-pagos-digitales-gasolineras-casetas",
-      "source": "Expansion MX",
-      "pub": "Fri, 27 Nov 2026 20:30:03 GMT"
-    },
-    {
-      "title": "Aguinaldo del ISSSTE 2026: cuándo cae el depósito y qué pensionados pueden recibirlo",
-      "link": "https://expansion.mx/finanzas-personales/2026/11/27/pago-aguinaldo-issste-2026-pensionados-fecha-deposito",
-      "source": "Expansion MX",
-      "pub": "Fri, 27 Nov 2026 19:39:48 GMT"
-    },
-    {
-      "title": "¿Por qué es tan improbable que vuelva a nevar en la CDMX como ocurrió en 1967?",
-      "link": "https://expansion.mx/tendencias/2026/11/27/por-que-no-vuelve-a-nevar-en-cdmx-nevada-1967",
-      "source": "Expansion MX",
-      "pub": "Fri, 27 Nov 2026 19:27:37 GMT"
     }
   ]
 }
