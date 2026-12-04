@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-03T10:27:59.381108+00:00",
+  "updated": "2026-12-04T07:11:37.433496+00:00",
   "colombia": [
+    {
+      "title": "Colombia tapers electricity supply as El Niño hits power generation",
+      "link": "https://thebogotapost.com/colombia-tapers-electricity-supply-as-el-nino-hits-power-generation/56911/",
+      "source": "The Bogota Post",
+      "pub": "Thu, 03 Dec 2026 22:29:17 +0000"
+    },
     {
       "title": "Armed group attack highlights energy vulnerability in rural Colombia",
       "link": "https://thebogotapost.com/armed-group-attack-highlights-energy-vulnerability-in-rural-colombia/56902/",
@@ -54,68 +60,62 @@
       "link": "https://thebogotapost.com/colombias-rebels-no-longer-considered-political-actors-under-landmark-new-law/56865/",
       "source": "The Bogota Post",
       "pub": "Wed, 04 Nov 2026 23:21:55 +0000"
-    },
-    {
-      "title": "Colombia president orders military deployment after bomb kills 4, including baby",
-      "link": "https://thebogotapost.com/colombia-president-orders-military-deployment-after-bomb-kills-4-including-baby/56862/",
-      "source": "The Bogota Post",
-      "pub": "Tue, 03 Nov 2026 17:12:51 +0000"
     }
   ],
   "mexico": [
     {
-      "title": "Lo más escuchado de Spotify en México 2026: Bad Bunny, Fuerza Regida y Mon Laferte lideran las listas",
-      "link": "https://expansion.mx/tecnologia/2026/12/02/mas-escuchado-spotify-mexico-2026-bad-bunny",
+      "title": "Farmacias Similares lleva Transformers a sus cajas sorpresa y pone a prueba la demanda con 50,000 piezas",
+      "link": "https://expansion.mx/mercadotecnia/2026/12/03/dr-simi-transformers-cajas-sorpresa-precio-donde-comprar",
       "source": "Expansion MX",
-      "pub": "Thu, 03 Dec 2026 01:30:10 GMT"
+      "pub": "Fri, 04 Dec 2026 00:47:14 GMT"
     },
     {
-      "title": "No todos los aguinaldos pagan impuestos, estos son los trabajadores exentos del impuesto en diciembre",
-      "link": "https://expansion.mx/finanzas-personales/2026/12/02/aguinaldo-2026-cantidad-recibir-sin-pagar-isr-sat",
+      "title": "Shein llega al SIC: cómo comprar su acción desde México y qué debes saber",
+      "link": "https://expansion.mx/mercados/2026/12/03/shein-llega-al-sic-como-comprar-su-accion-desde-mexico-y-que-debes-saber",
       "source": "Expansion MX",
-      "pub": "Thu, 03 Dec 2026 01:22:07 GMT"
+      "pub": "Fri, 04 Dec 2026 00:00:43 GMT"
     },
     {
-      "title": "Nemak abre una nueva fábrica en Georgia para producir componentes para vehículos eléctricos",
-      "link": "https://expansion.mx/empresas/2026/12/02/nemak-inaugura-planta-georgia-estados-unidos-giga-castings",
+      "title": "BP vende su negocio de gasolineras en México",
+      "link": "https://expansion.mx/empresas/2026/12/03/bp-vende-negocio-de-gasolineras-en-mexico",
       "source": "Expansion MX",
-      "pub": "Thu, 03 Dec 2026 00:33:36 GMT"
+      "pub": "Thu, 03 Dec 2026 23:44:53 GMT"
     },
     {
-      "title": "Aseguradoras reconocen “sensibilidad” de Sheinbaum a escuchar preocupaciones sobre reforma a gastos médicos",
-      "link": "https://expansion.mx/economia/2026/12/02/aseguradoras-reconocen-sensibilidad-de-sheinbaum-a-escuchar-preocupaciones-sobre-reforma-a-gastos-medicos",
+      "title": "Nombra Banamex a Jessica Roldán como nueva economista en jefe",
+      "link": "https://expansion.mx/economia/2026/12/03/nombra-banamex-a-jessica-roldan-como-nueva-economista-en-jefe",
       "source": "Expansion MX",
-      "pub": "Thu, 03 Dec 2026 00:32:16 GMT"
+      "pub": "Thu, 03 Dec 2026 23:35:57 GMT"
     },
     {
-      "title": "Grupo Carso, de Carlos Slim, subió 23.3% en noviembre y superó por mucho al IPC de la Bolsa Mexicana de Valores",
-      "link": "https://expansion.mx/mercados/2026/12/02/grupo-carso-subio-23-3-noviembre-ipc-bmv",
+      "title": "¿Por qué las pymes deben calcular el costo de sus transferencias internacionales?",
+      "link": "https://expansion.mx/economia/2026/12/03/por-que-las-pymes-deben-calcular-el-costo-de-sus-transferencias-internacionales",
       "source": "Expansion MX",
-      "pub": "Wed, 02 Dec 2026 23:36:38 GMT"
+      "pub": "Thu, 03 Dec 2026 21:57:50 GMT"
     },
     {
-      "title": "Spotify Wrapped 2026 revela tu alma gemela musical del otro lado del mundo y así puedes encontrarla",
-      "link": "https://expansion.mx/tecnologia/2026/12/02/spotify-wrapped-2026-alma-gemela-asi-puedes-encontrarla",
+      "title": "Se van de la CNBV los encargados de supervisar a las Sofipos mientras sube morosidad y caen ingresos",
+      "link": "https://expansion.mx/economia/2026/12/03/se-van-de-la-cnbv-los-encargados-de-supervisar-a-las-sofipos-mientras-sube-morosidad-y-caen-ingresos",
       "source": "Expansion MX",
-      "pub": "Wed, 02 Dec 2026 23:35:19 GMT"
+      "pub": "Thu, 03 Dec 2026 21:40:43 GMT"
     },
     {
-      "title": "Warren Buffett dejó una herencia que no cotiza en bolsa",
-      "link": "https://expansion.mx/economia/2026/12/02/warren-buffett-dejo-una-herencia-que-no-cotiza-en-bolsa",
+      "title": "Mientras en EU los data centers consumen 3 veces más agua, en México tienen la tecnología para reducir su uso",
+      "link": "https://expansion.mx/tecnologia/2026/12/03/consumo-agua-data-centers-mexico-eu",
       "source": "Expansion MX",
-      "pub": "Wed, 02 Dec 2026 23:03:28 GMT"
+      "pub": "Thu, 03 Dec 2026 21:20:40 GMT"
     },
     {
-      "title": "Hacienda busca personal con sueldo de 130,377 pesos mensuales, pero no cualquiera puede quedarse con el puesto",
-      "link": "https://expansion.mx/carrera/2026/12/02/secretaria-hacienda-ofrece-vacante-con-sueldo-130-000-pesos",
+      "title": "Bitcoin cae 15% tras alerta de EU sobre seguridad criptográfica",
+      "link": "https://expansion.mx/mercados/2026/12/03/bitcoin-cae-15-tras-alerta-eu-sobre-seguridad-criptografica",
       "source": "Expansion MX",
-      "pub": "Wed, 02 Dec 2026 22:19:02 GMT"
+      "pub": "Thu, 03 Dec 2026 21:05:37 GMT"
     },
     {
-      "title": "¿Te toca aguinaldo si trabajas medio tiempo? Lo que dice la ley sobre quienes trabajan menos de 40 horas a la semana",
-      "link": "https://expansion.mx/finanzas-personales/2026/12/02/te-toca-aguinaldo-si-trabajas-medio-tiempo-esto-dice-la-ley",
+      "title": "México suma más multimillonarios en 2026; riqueza sube 60%, reporta UBS",
+      "link": "https://expansion.mx/economia/2026/12/03/mexico-suma-mas-multimillonarios-en-2026-riqueza-sube-60-reporta-ubs",
       "source": "Expansion MX",
-      "pub": "Wed, 02 Dec 2026 22:07:05 GMT"
+      "pub": "Thu, 03 Dec 2026 20:38:51 GMT"
     }
   ]
 }
