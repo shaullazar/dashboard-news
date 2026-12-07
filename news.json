@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:12:55.525314+00:00",
+  "updated": "2026-12-07T00:11:11.593542+00:00",
   "colombia": [
     {
       "title": "Colombia tapers electricity supply as El Niño hits power generation",
@@ -64,6 +64,24 @@
   ],
   "mexico": [
     {
+      "title": "¿El opositor de Netanyahu es de izquierda o derecha? El general que promete \"reconstruir Israel\"",
+      "link": "https://expansion.mx/mundo/2026/12/06/opositor-netanyahu-izquierda-derecha-reconstruir-israel",
+      "source": "Expansion MX",
+      "pub": "Sun, 06 Dec 2026 22:43:28 GMT"
+    },
+    {
+      "title": "Aguinaldo y pensiones, un gancho para cometer fraudes digitales contra adultos mayores",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/06/aguinaldo-pensiones-fraudes-digitales-adultos-mayores",
+      "source": "Expansion MX",
+      "pub": "Sun, 06 Dec 2026 20:30:04 GMT"
+    },
+    {
+      "title": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
+      "link": "https://expansion.mx/empresas/2026/12/06/laposse-dulceria-mexicana-chocolates-fabrica-cdmx",
+      "source": "Expansion MX",
+      "pub": "Sun, 06 Dec 2026 19:06:49 GMT"
+    },
+    {
       "title": "El Ejército de Estados Unidos rompió 60 años sin ejecuciones para fusilar a Nidal Hasan",
       "link": "https://expansion.mx/mundo/2026/12/05/ejercito-estados-unidos-ejecucion-fusilar-nidal-hasan",
       "source": "Expansion MX",
@@ -104,24 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/04/impuestos-gasolina-diesel-diciembre-shcp",
       "source": "Expansion MX",
       "pub": "Sat, 05 Dec 2026 00:19:03 GMT"
-    },
-    {
-      "title": "Reporte sobre OpenAI arrastra al Nasdaq; el peso cierra en 19.80 por dólar",
-      "link": "https://expansion.mx/mercados/2026/12/04/reporte-sobre-openai-arrastra-al-nasdaq-el-peso-cierra-en-19-80-por-dolar",
-      "source": "Expansion MX",
-      "pub": "Fri, 04 Dec 2026 23:13:21 GMT"
-    },
-    {
-      "title": "El gobierno puso nuevos cupos a la carne importada, pero ¿qué son y cómo pueden afectar su precio?",
-      "link": "https://expansion.mx/empresas/2026/12/04/que-son-los-cupos-carne-como-impactan-precio",
-      "source": "Expansion MX",
-      "pub": "Fri, 04 Dec 2026 22:46:29 GMT"
-    },
-    {
-      "title": "Los trucos que usaba tu abuelo para cuidar su carro del frío, que hoy pueden dañar el tuyo hasta costarte miles de pesos",
-      "link": "https://expansion.mx/tendencias/2026/12/04/trucos-cuidar-carro-del-frio-que-danan-motor",
-      "source": "Expansion MX",
-      "pub": "Fri, 04 Dec 2026 22:18:43 GMT"
     }
   ]
 }
