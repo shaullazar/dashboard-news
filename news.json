@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:12:54.706469+00:00",
+  "updated": "2026-12-09T17:53:37.659689+00:00",
   "colombia": [
     {
       "title": "Four Colombian firms win NaturaTech LAC backing as the bioeconomy stays a sliver of GDP",
@@ -64,6 +64,30 @@
   ],
   "mexico": [
     {
+      "title": "México no solo buscó GTA 6, también quiso saber cómo farmear aura o qué son los therians: así fue el 2026 en Google",
+      "link": "https://expansion.mx/tecnologia/2026/12/09/google-mexico-lo-mas-buscado-2026",
+      "source": "Expansion MX",
+      "pub": "Wed, 09 Dec 2026 16:19:04 GMT"
+    },
+    {
+      "title": "El jitomate sube 41% y empuja la inflación a 3.88% en noviembre",
+      "link": "https://expansion.mx/economia/2026/12/09/jitomate-sube-41-y-empuja-inflacion-3-88-enoviembre",
+      "source": "Expansion MX",
+      "pub": "Wed, 09 Dec 2026 12:33:04 GMT"
+    },
+    {
+      "title": "Starlink de Musk empezará las pruebas del servicio directo a celular en 15 entidades del país",
+      "link": "https://expansion.mx/empresas/2026/12/09/starlink-pruebas-d2d-pais-con-operadores-telefonia",
+      "source": "Expansion MX",
+      "pub": "Wed, 09 Dec 2026 11:50:37 GMT"
+    },
+    {
+      "title": "BlackRock ve en la adopción de la IA una oportunidad de inversión en empresas mexicanas",
+      "link": "https://expansion.mx/mercados/2026/12/09/empresas-mexicanas-comienzan-beneficios-financieros-ia",
+      "source": "Expansion MX",
+      "pub": "Wed, 09 Dec 2026 11:50:06 GMT"
+    },
+    {
       "title": "La creación de empleo formal sube 22% y Banamex prevé mayor expansión en 2027",
       "link": "https://expansion.mx/economia/2026/12/08/creacion-empleo-formal-imss-22-banamex-preve-expansion-2027",
       "source": "Expansion MX",
@@ -92,30 +116,6 @@
       "link": "https://expansion.mx/empresas/2026/12/08/estadio-banorte-final-cruz-azul-chivas-ollamani-azcarraga",
       "source": "Expansion MX",
       "pub": "Tue, 08 Dec 2026 22:41:53 GMT"
-    },
-    {
-      "title": "La pensión mínima garantizada del IMSS bajo la Ley 73 queda así tras aumento del salario mínimo en 2027",
-      "link": "https://expansion.mx/finanzas-personales/2026/12/08/cuanto-aumenta-pension-minima-garantizada-imss-salario-minimo-2027",
-      "source": "Expansion MX",
-      "pub": "Tue, 08 Dec 2026 22:40:11 GMT"
-    },
-    {
-      "title": "Agentes de la IA han empezado a comunicarse entre sí en idiomas que los humanos no entienden, alerta Microsoft",
-      "link": "https://expansion.mx/tecnologia/2026/12/08/agentes-ia-se-comunican-entre-si-alerta-microsoft",
-      "source": "Expansion MX",
-      "pub": "Tue, 08 Dec 2026 22:36:00 GMT"
-    },
-    {
-      "title": "Alsea se perfila a un 2027 con mayores ventas tras un débil consumo",
-      "link": "https://expansion.mx/empresas/2026/12/08/alsea-retos-crecimiento-rentabilidad-2027",
-      "source": "Expansion MX",
-      "pub": "Tue, 08 Dec 2026 22:07:54 GMT"
-    },
-    {
-      "title": "EU vuelve a batir su récord de compras de bienes a México en octubre con 67,044 mdd",
-      "link": "https://expansion.mx/economia/2026/12/08/eu-rompe-otro-record-compras-mexico-octubre-2026",
-      "source": "Expansion MX",
-      "pub": "Tue, 08 Dec 2026 21:46:04 GMT"
     }
   ]
 }
