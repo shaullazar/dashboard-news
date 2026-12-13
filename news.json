@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:55:12.919804+00:00",
+  "updated": "2026-12-13T09:49:49.327688+00:00",
   "colombia": [
     {
       "title": "‘We depend on a miracle’: Ex-Minister Alejandro Gaviria on Colombia’s fiscal crisis",
@@ -64,6 +64,42 @@
   ],
   "mexico": [
     {
+      "title": "Trump se dice confiado en que Putin detenga la escalada de la guerra en Ucrania",
+      "link": "https://expansion.mx/mundo/2026/12/12/trump-se-dice-confiado-que-putin-detenga-guerra-en-ucrania",
+      "source": "Expansion MX",
+      "pub": "Sat, 12 Dec 2026 20:14:14 GMT"
+    },
+    {
+      "title": "México rechaza los señalamientos de EU por sobrecapacidad industrial y confía en un acuerdo",
+      "link": "https://expansion.mx/economia/2026/12/12/mexico-rechaza-senalamientos-de-eu-sobre-sobrecapacidad",
+      "source": "Expansion MX",
+      "pub": "Sat, 12 Dec 2026 19:30:54 GMT"
+    },
+    {
+      "title": "Jeff Bezoss se adueña de la final Chivas-Cruz Azul y pone a prueba el negocio del futbol en la era del streaming",
+      "link": "https://expansion.mx/empresas/2026/12/12/jeff-bezos-final-chivas-cruz-azul-prueba-acceso-futbol",
+      "source": "Expansion MX",
+      "pub": "Sat, 12 Dec 2026 18:00:29 GMT"
+    },
+    {
+      "title": "EU resuelve contra México por sobrecapacidad industrial en plena negociación arancelaria",
+      "link": "https://expansion.mx/economia/2026/12/12/eu-resuelve-contra-mexico-por-sobrecapacidad-industrial",
+      "source": "Expansion MX",
+      "pub": "Sat, 12 Dec 2026 17:18:05 GMT"
+    },
+    {
+      "title": "Vence plazo para que bancos faciliten el uso de CoDi en sus apps",
+      "link": "https://expansion.mx/economia/2026/12/12/vence-plazo-para-que-bancos-faciliten-el-uso-de-codi-en-sus-apps",
+      "source": "Expansion MX",
+      "pub": "Sat, 12 Dec 2026 11:50:25 GMT"
+    },
+    {
+      "title": "¿Cómo disfrutar de un café de especialidad sin salir de casa?",
+      "link": "https://expansion.mx/tecnologia/2026/12/12/resena-cafetera-kitchenaid-kf3-cafe-especialidad-casa-precio",
+      "source": "Expansion MX",
+      "pub": "Sat, 12 Dec 2026 11:50:22 GMT"
+    },
+    {
       "title": "Televisa abrió el futbol mexicano de paga con Sky y 28 años después Amazon se queda con la final de Chivas vs. Cruz Azul",
       "link": "https://expansion.mx/empresas/2026/12/11/televisa-sky-y-la-final-chivas-cruz-azul-por-amazon",
       "source": "Expansion MX",
@@ -86,42 +122,6 @@
       "link": "https://expansion.mx/empresas/2026/12/11/cuatro-soles-vinos-mexicanos-competencia-importados",
       "source": "Expansion MX",
       "pub": "Fri, 11 Dec 2026 23:57:38 GMT"
-    },
-    {
-      "title": "El IEPS de 2027 amplía la brecha fiscal entre fumadores de cigarros y habanos",
-      "link": "https://expansion.mx/economia/2026/12/11/ieps-de-2027-amplia-brecha-fiscal-fumadores-cigarros-habanos",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 23:51:41 GMT"
-    },
-    {
-      "title": "Chivas vs. Cruz Azul: dónde ver la Final del Apertura 2026, a qué hora empieza y cuánto cuesta la transmisión",
-      "link": "https://expansion.mx/tendencias/2026/12/11/donde-ver-chivas-cruz-azul-final-amazon-prime-video-2026",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 23:39:09 GMT"
-    },
-    {
-      "title": "Banamex: Diferencial de tasas disparará al dólar a 20.84 pesos en 2027",
-      "link": "https://expansion.mx/mercados/2026/12/11/peso-dolar-19-83-banamex-preve-menor-brecha-tasas-2027",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 23:21:29 GMT"
-    },
-    {
-      "title": "“Nada de despedidas. Solo abrazos”: Ikea despide a Punch, el macaco que hizo viral el peluche de 299 pesos en México",
-      "link": "https://expansion.mx/mercadotecnia/2026/12/11/ikea-despide-a-punch-con-este-emotivo-homenaje",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 21:50:02 GMT"
-    },
-    {
-      "title": "Alejandro Franco, el mexicano que alista la primera fábrica de chips en territorio nacional",
-      "link": "https://expansion.mx/carrera/2026/12/11/alejandro-franco-qsm-semiconductores-mexico",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 21:23:51 GMT"
-    },
-    {
-      "title": "“Siempre he pagado en efectivo”: la resistencia a las gasolineras sin billetes y monedas",
-      "link": "https://expansion.mx/economia/2026/12/11/siempre-he-pagado-efectivo-gasolineras-sin-billetes-y-monedas",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 19:42:25 GMT"
     }
   ]
 }
