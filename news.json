@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:23:37.166090+00:00",
+  "updated": "2026-12-14T15:51:59.588748+00:00",
   "colombia": [
     {
       "title": "‘We depend on a miracle’: Ex-Minister Alejandro Gaviria on Colombia’s fiscal crisis",
@@ -64,6 +64,42 @@
   ],
   "mexico": [
     {
+      "title": "WhatsApp, Facebook e Instagram presentan fallas este domingo 13 de diciembre; reportan problemas con fotos y audios",
+      "link": "https://expansion.mx/tecnologia/2026/12/13/whatsapp-instagram-facebook-fallas-domingo-13-de-diciembre",
+      "source": "Expansion MX",
+      "pub": "Mon, 14 Dec 2026 04:55:45 GMT"
+    },
+    {
+      "title": "Esta universidad creó una letra que busca impedir que la inteligencia artificial copie textos",
+      "link": "https://expansion.mx/tecnologia/2026/12/13/letra-busca-impedir-inteligencia-artificial-copie-textos",
+      "source": "Expansion MX",
+      "pub": "Sun, 13 Dec 2026 22:53:49 GMT"
+    },
+    {
+      "title": "Starlink de Elon Musk llega a los autobuses de ADO para mantener la conexión en carretera",
+      "link": "https://expansion.mx/empresas/2026/12/13/starlink-elon-musk-autobuses-ado-conexion-carretera",
+      "source": "Expansion MX",
+      "pub": "Sun, 13 Dec 2026 20:18:27 GMT"
+    },
+    {
+      "title": "No basta con pagar a tiempo, así puedes conseguir una línea de crédito más alta en BBVA y Banamex",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/13/asi-puedes-conseguir-linea-credito-mas-alta-bbva-banamex",
+      "source": "Expansion MX",
+      "pub": "Sun, 13 Dec 2026 18:45:18 GMT"
+    },
+    {
+      "title": "Chivas vs. Cruz Azul: no va en TV abierta, dónde ver la Final, a qué hora y cuánto cuesta",
+      "link": "https://expansion.mx/tendencias/2026/12/13/donde-ver-chivas-cruz-azul-final-domingo-13-diciembre-2026",
+      "source": "Expansion MX",
+      "pub": "Sun, 13 Dec 2026 17:46:09 GMT"
+    },
+    {
+      "title": "El G20 de Trump centra su atención en la llamada de zoom con Putín y la cena con Xi Jinping",
+      "link": "https://expansion.mx/mundo/2026/12/13/trump-tendra-participacion-de-putin-y-cena-con-xi-jinping",
+      "source": "Expansion MX",
+      "pub": "Sun, 13 Dec 2026 17:17:10 GMT"
+    },
+    {
       "title": "Trump se dice confiado en que Putin detenga la escalada de la guerra en Ucrania",
       "link": "https://expansion.mx/mundo/2026/12/12/trump-se-dice-confiado-que-putin-detenga-guerra-en-ucrania",
       "source": "Expansion MX",
@@ -86,42 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/12/eu-resuelve-contra-mexico-por-sobrecapacidad-industrial",
       "source": "Expansion MX",
       "pub": "Sat, 12 Dec 2026 17:18:05 GMT"
-    },
-    {
-      "title": "Vence plazo para que bancos faciliten el uso de CoDi en sus apps",
-      "link": "https://expansion.mx/economia/2026/12/12/vence-plazo-para-que-bancos-faciliten-el-uso-de-codi-en-sus-apps",
-      "source": "Expansion MX",
-      "pub": "Sat, 12 Dec 2026 11:50:25 GMT"
-    },
-    {
-      "title": "¿Cómo disfrutar de un café de especialidad sin salir de casa?",
-      "link": "https://expansion.mx/tecnologia/2026/12/12/resena-cafetera-kitchenaid-kf3-cafe-especialidad-casa-precio",
-      "source": "Expansion MX",
-      "pub": "Sat, 12 Dec 2026 11:50:22 GMT"
-    },
-    {
-      "title": "Televisa abrió el futbol mexicano de paga con Sky y 28 años después Amazon se queda con la final de Chivas vs. Cruz Azul",
-      "link": "https://expansion.mx/empresas/2026/12/11/televisa-sky-y-la-final-chivas-cruz-azul-por-amazon",
-      "source": "Expansion MX",
-      "pub": "Sat, 12 Dec 2026 01:24:25 GMT"
-    },
-    {
-      "title": "Regresa el subsidio para la gasolina Magna, pero sólo será de 0.08 pesos por litro",
-      "link": "https://expansion.mx/economia/2026/12/11/impuestos-gasolina-diesel-diciembre-12-18-shcp",
-      "source": "Expansion MX",
-      "pub": "Sat, 12 Dec 2026 00:03:27 GMT"
-    },
-    {
-      "title": "Industria del plástico logra reducción a la cuota del PVC pero la industria aún enfrenta costos elevados",
-      "link": "https://expansion.mx/empresas/2026/12/11/industria-del-plastico-logra-reduccion-a-la-cuota-del-pvc-pero-la-industria-aun-enfrenta-costos-elevados",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 23:58:36 GMT"
-    },
-    {
-      "title": "Cuatro Soles enfrenta a los vinos importados con precios bajos y nuevos sabores",
-      "link": "https://expansion.mx/empresas/2026/12/11/cuatro-soles-vinos-mexicanos-competencia-importados",
-      "source": "Expansion MX",
-      "pub": "Fri, 11 Dec 2026 23:57:38 GMT"
     }
   ]
 }
