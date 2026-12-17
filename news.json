@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-17T16:05:49.464703+00:00",
+  "updated": "2026-12-17T20:29:57.086240+00:00",
   "colombia": [
+    {
+      "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
+      "link": "https://thebogotapost.com/jamaica-wants-to-replicate-procolombia-the-initiative-colombia-is-phasing-out/56929/",
+      "source": "The Bogota Post",
+      "pub": "Thu, 17 Dec 2026 20:00:48 +0000"
+    },
     {
       "title": "‘We depend on a miracle’: Ex-Minister Alejandro Gaviria on Colombia’s fiscal crisis",
       "link": "https://thebogotapost.com/we-depend-on-a-miracle-ex-minister-alejandro-gaviria-on-colombias-fiscal-crisis/56924/",
@@ -54,17 +60,29 @@
       "link": "https://thebogotapost.com/world-leaders-to-debate-water-security-at-horasis-global-summit-in-colombia/56877/",
       "source": "The Bogota Post",
       "pub": "Mon, 09 Nov 2026 19:19:45 +0000"
-    },
-    {
-      "title": "Colombia ex-President Gustavo Petro in hot water over sex for contracts claims",
-      "link": "https://thebogotapost.com/colombia-ex-president-gustavo-petro-in-hot-water-over-sex-for-contracts-claims/56873/",
-      "source": "The Bogota Post",
-      "pub": "Fri, 06 Nov 2026 21:23:50 +0000"
     }
   ],
   "mexico": [
     {
-      "title": "TikTok deberá pagar multa de 1,910 mdd por su “diseño adictivo” e ignorar “impacto perjudicial” a usuarios",
+      "title": "La CNE quiere regularizar 40,000 autoconsumos de combustible antes de que termine 2026 pero apenas lleva 12% de avance",
+      "link": "https://expansion.mx/empresas/2026/12/17/autoconsumos-irregulares-combustibles-cne-regularizacion",
+      "source": "Expansion MX",
+      "pub": "Thu, 17 Dec 2026 18:30:41 GMT"
+    },
+    {
+      "title": "Telmex, Megacable, Izzi y Totalplay retiran 2,462 km de cable aéreo en la CDMX",
+      "link": "https://expansion.mx/empresas/2026/12/17/telmex-megacable-izzi-totalplay-retiran-cable-aereo-cdmx",
+      "source": "Expansion MX",
+      "pub": "Thu, 17 Dec 2026 17:24:15 GMT"
+    },
+    {
+      "title": "El escándalo de Nvidia pone bajo presión a un negociador clave del T-MEC",
+      "link": "https://expansion.mx/mundo/2026/12/17/howard-lutnick-senado-escandalo-nvidia-negociacion-tmec",
+      "source": "Expansion MX",
+      "pub": "Thu, 17 Dec 2026 17:20:17 GMT"
+    },
+    {
+      "title": "TikTok deberá pagar multa de 2,040 mdd por su “diseño adictivo” e ignorar “impacto perjudicial” a usuarios",
       "link": "https://expansion.mx/tecnologia/2026/12/17/union-europea-sanciona-tiktok-diseno-adictivo",
       "source": "Expansion MX",
       "pub": "Thu, 17 Dec 2026 15:55:20 GMT"
@@ -104,24 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
       "source": "Expansion MX",
       "pub": "Thu, 17 Dec 2026 11:50:21 GMT"
-    },
-    {
-      "title": "Telefónica cierra la venta de la filial mexicana a Oxio por 450 mdd, pero financiará el 69% de la compra",
-      "link": "https://expansion.mx/empresas/2026/12/16/telefonica-cierra-venta-oxio-financiara-compra",
-      "source": "Expansion MX",
-      "pub": "Wed, 16 Dec 2026 23:02:33 GMT"
-    },
-    {
-      "title": "La productividad en industria electrónica en México sube 55% desde 2020",
-      "link": "https://expansion.mx/economia/2026/12/16/productividad-electronica-sube-productividad-mexico",
-      "source": "Expansion MX",
-      "pub": "Wed, 16 Dec 2026 22:48:57 GMT"
-    },
-    {
-      "title": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
-      "link": "https://expansion.mx/empresas/2026/12/16/carlos-slim-compras-empresas-petroleo-mexico-2026",
-      "source": "Expansion MX",
-      "pub": "Wed, 16 Dec 2026 22:47:26 GMT"
     }
   ]
 }
