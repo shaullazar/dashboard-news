@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:29:57.086240+00:00",
+  "updated": "2026-12-17T23:45:50.292374+00:00",
   "colombia": [
     {
       "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
@@ -64,12 +64,6 @@
   ],
   "mexico": [
     {
-      "title": "La CNE quiere regularizar 40,000 autoconsumos de combustible antes de que termine 2026 pero apenas lleva 12% de avance",
-      "link": "https://expansion.mx/empresas/2026/12/17/autoconsumos-irregulares-combustibles-cne-regularizacion",
-      "source": "Expansion MX",
-      "pub": "Thu, 17 Dec 2026 18:30:41 GMT"
-    },
-    {
       "title": "Telmex, Megacable, Izzi y Totalplay retiran 2,462 km de cable aéreo en la CDMX",
       "link": "https://expansion.mx/empresas/2026/12/17/telmex-megacable-izzi-totalplay-retiran-cable-aereo-cdmx",
       "source": "Expansion MX",
@@ -82,7 +76,7 @@
       "pub": "Thu, 17 Dec 2026 17:20:17 GMT"
     },
     {
-      "title": "TikTok deberá pagar multa de 2,040 mdd por su “diseño adictivo” e ignorar “impacto perjudicial” a usuarios",
+      "title": "TikTok deberá pagar multa de 1,910 mdd por su “diseño adictivo” e ignorar “impacto perjudicial” a usuarios",
       "link": "https://expansion.mx/tecnologia/2026/12/17/union-europea-sanciona-tiktok-diseno-adictivo",
       "source": "Expansion MX",
       "pub": "Thu, 17 Dec 2026 15:55:20 GMT"
@@ -122,6 +116,12 @@
       "link": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
       "source": "Expansion MX",
       "pub": "Thu, 17 Dec 2026 11:50:21 GMT"
+    },
+    {
+      "title": "Telefónica cierra la venta de la filial mexicana a Oxio por 450 mdd, pero financiará el 69% de la compra",
+      "link": "https://expansion.mx/empresas/2026/12/16/telefonica-cierra-venta-oxio-financiara-compra",
+      "source": "Expansion MX",
+      "pub": "Wed, 16 Dec 2026 23:02:33 GMT"
     }
   ]
 }
