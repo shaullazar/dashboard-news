@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:52:42.099189+00:00",
+  "updated": "2026-12-18T23:10:34.547498+00:00",
   "colombia": [
     {
       "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
@@ -64,30 +64,6 @@
   ],
   "mexico": [
     {
-      "title": "El mercado mexicano acelera la transición hacia los pagos digitales",
-      "link": "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales",
-      "source": "Expansion MX",
-      "pub": "Fri, 18 Dec 2026 19:21:11 GMT"
-    },
-    {
-      "title": "¿Qué va a pasar con mi línea Movistar tras la salida de Telefónica de México?",
-      "link": "https://expansion.mx/empresas/2026/12/18/que-va-pasar-linea-movistar-salida-telefonica-mexico",
-      "source": "Expansion MX",
-      "pub": "Fri, 18 Dec 2026 17:00:48 GMT"
-    },
-    {
-      "title": "La cofundadora de Anthropic se convierte en la empresaria más rica de EU por fortuna propia: ella es Daniela Amodei",
-      "link": "https://expansion.mx/tecnologia/2026/12/18/daniela-amodei-anthropic-mujer-mas-rica-estados-unidos",
-      "source": "Expansion MX",
-      "pub": "Fri, 18 Dec 2026 16:26:29 GMT"
-    },
-    {
-      "title": "Final América vs Rayadas: de ganar 2,000 pesos a dominar el fútbol del continente y agotar boletos en tiempo récord",
-      "link": "https://expansion.mx/tendencias/2026/12/18/america-vs-rayadas-de-ganar-2-000-pesos-a-dominar-el-futbol",
-      "source": "Expansion MX",
-      "pub": "Fri, 18 Dec 2026 16:24:46 GMT"
-    },
-    {
       "title": "El dólar rompe la barrera de los 20 pesos y la moneda mexicana lidera las pérdidas entre emergentes",
       "link": "https://expansion.mx/mercados/2026/12/18/peso-pierde-atractivo-dolar-amenaza-consolidarse-20-pesos",
       "source": "Expansion MX",
@@ -122,6 +98,30 @@
       "link": "https://expansion.mx/economia/2026/12/18/la-crisis-de-precios-en-los-seguros-medicos-obliga-a-las-aseguradoras-a-reinventar-sus-polizas",
       "source": "Expansion MX",
       "pub": "Fri, 18 Dec 2026 11:50:13 GMT"
+    },
+    {
+      "title": "JAC anticipa cierres de agencias automotrices en 2027 y ajustes en la cobertura de las marcas en México",
+      "link": "https://expansion.mx/empresas/2026/12/18/jac-cierre-agencias-autos-2027-deducciones-rentabilidad",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 11:34:52 GMT"
+    },
+    {
+      "title": "Volaris amplía su mapa de vuelos desde el AICM a seis ciudades estadounidenses",
+      "link": "https://expansion.mx/empresas/2026/12/17/volaris-amplia-vuelos-aicm-seis-ciudad-estadounidenses",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 01:20:08 GMT"
+    },
+    {
+      "title": "El aguinaldo puede crecer hasta 15% y la clave está en los requisitos de CETES, Nu, Mercado Pago y Klar",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/17/invertir-aguinaldo-cetes-nu-mercado-pago-klar",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 00:40:08 GMT"
+    },
+    {
+      "title": "Nvidia salta 11.75% y lidera el rebote de Wall Street",
+      "link": "https://expansion.mx/mercados/2026/12/17/nvidia-salta-11-75-y-lidera-el-rebote-de-wall-street",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 00:12:53 GMT"
     }
   ]
 }
