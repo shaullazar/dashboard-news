@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:49:55.543473+00:00",
+  "updated": "2026-12-19T20:35:02.332439+00:00",
   "colombia": [
     {
       "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
@@ -64,24 +64,6 @@
   ],
   "mexico": [
     {
-      "title": "Ley de rentas en CDMX amenaza la inversión y puede agravar la escasez de vivienda, advierte Barclays",
-      "link": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
-      "source": "Expansion MX",
-      "pub": "Sat, 19 Dec 2026 17:07:03 GMT"
-    },
-    {
-      "title": "Una consola china me devolvió los videojuegos que creí haber dejado atrás",
-      "link": "https://expansion.mx/tecnologia/2026/12/19/consolas-retro-portatiles-chinas-precios-resena",
-      "source": "Expansion MX",
-      "pub": "Sat, 19 Dec 2026 11:50:20 GMT"
-    },
-    {
-      "title": "Un regalo de Navidad que puede convertirse en una devolución del SAT",
-      "link": "https://expansion.mx/finanzas-personales/2026/12/19/aguinaldo-ppr-deducir-isr-2026-devolucion-sat-2027",
-      "source": "Expansion MX",
-      "pub": "Sat, 19 Dec 2026 11:50:02 GMT"
-    },
-    {
       "title": "El respaldo financiero de Coppel impulsa los planes de viaje de fin de año",
       "link": "https://expansion.mx/finanzas-personales/2026/12/18/el-respaldo-financiero-de-coppel-impulsa-los-planes-de-viaje",
       "source": "Expansion MX",
@@ -116,6 +98,24 @@
       "link": "https://expansion.mx/tecnologia/2026/12/18/microsoft-recomienda-reinstalar-windows-11-despues-del-fallo",
       "source": "Expansion MX",
       "pub": "Fri, 18 Dec 2026 22:00:06 GMT"
+    },
+    {
+      "title": "Flō Networks mejora oferta de Tomás Milmo por Axtel con un aumento de 1,100 mdp",
+      "link": "https://expansion.mx/empresas/2026/12/18/flo-networks-mejora-oferta-tomas-milmo-axtel",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 21:52:27 GMT"
+    },
+    {
+      "title": "Miller High Life quiere que el six-pack de cerveza entre a la lista de regalos a través de una tarjeta de experiencias",
+      "link": "https://expansion.mx/mercadotecnia/2026/12/18/miller-high-life-beer-card-oxxo-experiencias",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 21:01:19 GMT"
+    },
+    {
+      "title": "Hacienda apuesta por financiarse en casa y prevé menores necesidades de deuda en 2027",
+      "link": "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 20:42:30 GMT"
     }
   ]
 }
