@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:25:06.737263+00:00",
+  "updated": "2026-12-20T02:01:13.234992+00:00",
   "colombia": [
     {
       "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
@@ -64,6 +64,12 @@
   ],
   "mexico": [
     {
+      "title": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
+      "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
+      "source": "Expansion MX",
+      "pub": "Sat, 19 Dec 2026 20:46:56 GMT"
+    },
+    {
       "title": "Presidente de Cuba promete \"el infierno en la tierra\" ante eventual agresión tras amenazas de Trump",
       "link": "https://expansion.mx/mundo/2026/12/19/presidente-de-cuba-promete-el-infierno-en-la-tierra-ante-eventual-agresion-tras-amenazas-de-trump",
       "source": "Expansion MX",
@@ -116,12 +122,6 @@
       "link": "https://expansion.mx/mercados/2026/12/18/peso-acumula-cinco-semanas-depreciacion-20-14-por-dolar",
       "source": "Expansion MX",
       "pub": "Fri, 18 Dec 2026 23:31:16 GMT"
-    },
-    {
-      "title": "Luigi Mangione, asesino confeso de ejecutivo de aseguradora, condenado a 35 años de prisión",
-      "link": "https://expansion.mx/mundo/2026/12/18/luigi-mangione-asesino-confeso-de-ejecutivo-de-aseguradora-condenado-a-35-anos-de-prision",
-      "source": "Expansion MX",
-      "pub": "Fri, 18 Dec 2026 23:02:23 GMT"
     }
   ]
 }
