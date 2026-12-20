@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:57:31.019090+00:00",
+  "updated": "2026-12-20T20:59:05.526009+00:00",
   "colombia": [
     {
       "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
@@ -64,12 +64,6 @@
   ],
   "mexico": [
     {
-      "title": "Probé la Shark PowerPro Flex Reveal, una aspiradora que iguala la potencia de una Dyson V11 sin pagar de más",
-      "link": "https://expansion.mx/tecnologia/2026/12/20/resena-aspiradora-shark-powerpro-flex-reveal-precio",
-      "source": "Expansion MX",
-      "pub": "Sun, 20 Dec 2026 14:00:22 GMT"
-    },
-    {
       "title": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
       "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
       "source": "Expansion MX",
@@ -122,6 +116,12 @@
       "link": "https://expansion.mx/empresas/2026/12/18/maja-sportswear-expansion-internacional-guatemala",
       "source": "Expansion MX",
       "pub": "Fri, 18 Dec 2026 23:47:55 GMT"
+    },
+    {
+      "title": "Dólar se dispara a 20.14 pesos; moneda mexicana acumula cinco semanas de depreciación",
+      "link": "https://expansion.mx/mercados/2026/12/18/peso-acumula-cinco-semanas-depreciacion-20-14-por-dolar",
+      "source": "Expansion MX",
+      "pub": "Fri, 18 Dec 2026 23:31:16 GMT"
     }
   ]
 }
