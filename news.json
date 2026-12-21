@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:27:01.590168+00:00",
+  "updated": "2026-12-21T13:22:43.679356+00:00",
   "colombia": [
     {
       "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
@@ -64,6 +64,12 @@
   ],
   "mexico": [
     {
+      "title": "El GAFI exhibe que bancos y firmas cripto desconocen cómo congelar cuentas por lavado de dinero en México",
+      "link": "https://expansion.mx/economia/2026/12/21/el-gafi-exhibe-que-bancos-y-firmas-cripto-desconocen-como-congelar-cuentas-por-lavado-de-dinero-en-mexico",
+      "source": "Expansion MX",
+      "pub": "Mon, 21 Dec 2026 11:50:47 GMT"
+    },
+    {
       "title": "Pensión IMSS 2027 inicia depósitos el 4 de enero y estas son las fechas completas para pensionados del instituto",
       "link": "https://expansion.mx/finanzas-personales/2026/12/20/pension-imss-2027-4-enero-calendario-completo-pensionados",
       "source": "Expansion MX",
@@ -116,12 +122,6 @@
       "link": "https://expansion.mx/finanzas-personales/2026/12/18/el-respaldo-financiero-de-coppel-impulsa-los-planes-de-viaje",
       "source": "Expansion MX",
       "pub": "Sat, 19 Dec 2026 00:29:48 GMT"
-    },
-    {
-      "title": "Hacienda tendrá su Navidad: cobrará 100% del IEPS a la gasolina Magna y Premium",
-      "link": "https://expansion.mx/economia/2026/12/18/hacienda-tendra-su-navidad-cobrara-100-del-ieps-a-la-gasolina-magna-y-premium",
-      "source": "Expansion MX",
-      "pub": "Fri, 18 Dec 2026 23:59:46 GMT"
     }
   ]
 }
