@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:11:48.870105+00:00",
+  "updated": "2026-12-21T05:27:01.590168+00:00",
   "colombia": [
     {
       "title": "Jamaica Wants to Replicate ProColombia: The Initiative Colombia Is Phasing Out",
@@ -64,6 +64,12 @@
   ],
   "mexico": [
     {
+      "title": "Pensión IMSS 2027 inicia depósitos el 4 de enero y estas son las fechas completas para pensionados del instituto",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/20/pension-imss-2027-4-enero-calendario-completo-pensionados",
+      "source": "Expansion MX",
+      "pub": "Sun, 20 Dec 2026 21:13:30 GMT"
+    },
+    {
       "title": "Probé la Shark PowerPro Flex Reveal, una aspiradora que iguala la potencia de una Dyson V11 sin pagar de más",
       "link": "https://expansion.mx/tecnologia/2026/12/20/resena-aspiradora-shark-powerpro-flex-reveal-precio",
       "source": "Expansion MX",
@@ -116,12 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/18/hacienda-tendra-su-navidad-cobrara-100-del-ieps-a-la-gasolina-magna-y-premium",
       "source": "Expansion MX",
       "pub": "Fri, 18 Dec 2026 23:59:46 GMT"
-    },
-    {
-      "title": "MAJA Sportswear comienza su internacionalización en Guatemala",
-      "link": "https://expansion.mx/empresas/2026/12/18/maja-sportswear-expansion-internacional-guatemala",
-      "source": "Expansion MX",
-      "pub": "Fri, 18 Dec 2026 23:47:55 GMT"
     }
   ]
 }
