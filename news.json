@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:49:38.490635+00:00",
+  "updated": "2026-12-23T07:54:39.716679+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,30 @@
   ],
   "mexico": [
     {
+      "title": "Volaris cae en la BMV ante aval de fusión condicionada por CNA; nerviosismo en semiconductores pega a Wall Street",
+      "link": "https://expansion.mx/economia/2026/12/22/volaris-cae-en-la-bmv-ante-aval-de-fusion-condicionada-por-cna-nerviosismo-en-semiconductores-pega-a-wall-street",
+      "source": "Expansion MX",
+      "pub": "Tue, 22 Dec 2026 23:54:57 GMT"
+    },
+    {
+      "title": "Avengers Doomsday ya no exige un boleto premium para ver la escena poscréditos en Cinépolis",
+      "link": "https://expansion.mx/mercadotecnia/2026/12/22/avengers-doomsday-escena-postcreditos-cinepolis",
+      "source": "Expansion MX",
+      "pub": "Tue, 22 Dec 2026 23:06:26 GMT"
+    },
+    {
+      "title": "La inflación y el jitomate amenazan la cena de Navidad y Año Nuevo con otro golpe al bolsillo familiar",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/22/cuanto-costara-cena-de-navidad-ano-nuevo-bolsillo-familiar",
+      "source": "Expansion MX",
+      "pub": "Tue, 22 Dec 2026 22:21:32 GMT"
+    },
+    {
+      "title": "S&P baja calificación de Nvidia por fallas en sus controles internos y riesgos regulatorios",
+      "link": "https://expansion.mx/mercados/2026/12/22/s-p-baja-calificacion-de-nvidia-por-fallas-en-sus-controles-internos-y-riesgos-regulatorios",
+      "source": "Expansion MX",
+      "pub": "Tue, 22 Dec 2026 22:20:22 GMT"
+    },
+    {
       "title": "Flō Networks se retira de la puja por Axtel ante falta de respaldo corporativo",
       "link": "https://expansion.mx/empresas/2026/12/22/flo-networks-retira-oferta-compra-axtel",
       "source": "Expansion MX",
@@ -98,24 +122,6 @@
       "link": "https://expansion.mx/empresas/2026/12/22/subiran-vuelos-viva-volaris-fusion-condiciones",
       "source": "Expansion MX",
       "pub": "Tue, 22 Dec 2026 18:53:14 GMT"
-    },
-    {
-      "title": "Fitch baja calificaciones de Bankaool; advierte deterioro en indicadores de capitalización",
-      "link": "https://expansion.mx/economia/2026/12/22/fitch-baja-calificaciones-de-bankaool-advierte-deterioro-en-indicadores-de-capitalizacion",
-      "source": "Expansion MX",
-      "pub": "Tue, 22 Dec 2026 18:04:14 GMT"
-    },
-    {
-      "title": "Inversionistas celebran cambios en el América mientras la BMV opera con ganancias",
-      "link": "https://expansion.mx/economia/2026/12/22/acciones-america-disparan-bmv-hoy",
-      "source": "Expansion MX",
-      "pub": "Tue, 22 Dec 2026 17:38:56 GMT"
-    },
-    {
-      "title": "Xbox explica por qué se cayó Xbox Live y no se podía iniciar sesión para jugar GTA VI",
-      "link": "https://expansion.mx/tecnologia/2026/12/22/xbox-restablece-xbox-live-falla-general-22-diciembre-2026",
-      "source": "Expansion MX",
-      "pub": "Tue, 22 Dec 2026 17:35:05 GMT"
     }
   ]
 }
