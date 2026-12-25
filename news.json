@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:36:27.696748+00:00",
+  "updated": "2026-12-25T18:57:29.830413+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,36 @@
   ],
   "mexico": [
     {
+      "title": "Pensión IMSS 2027: el primer depósito será el 4 de enero, cuánto recibirán y el aumento para jubilados bajo la Ley 73",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/25/pension-imss-2027-enero-cuanto-recibiran-aumento-ley-73",
+      "source": "Expansion MX",
+      "pub": "Fri, 25 Dec 2026 18:43:07 GMT"
+    },
+    {
+      "title": "Horario de Sam’s Club y Costco el 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
+      "link": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
+      "source": "Expansion MX",
+      "pub": "Fri, 25 Dec 2026 17:32:30 GMT"
+    },
+    {
+      "title": "Nueve gadgets que no necesitas, pero que agradecerás tener en 2027",
+      "link": "https://expansion.mx/tecnologia/2026/12/25/gadgets-para-autorregalarte-2027",
+      "source": "Expansion MX",
+      "pub": "Fri, 25 Dec 2026 14:00:56 GMT"
+    },
+    {
+      "title": "Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
+      "link": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
+      "source": "Expansion MX",
+      "pub": "Fri, 25 Dec 2026 14:00:50 GMT"
+    },
+    {
+      "title": "El registro telefónico redujo la portabilidad numérica, pero benefició a Telcel y Bait",
+      "link": "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait",
+      "source": "Expansion MX",
+      "pub": "Fri, 25 Dec 2026 11:55:08 GMT"
+    },
+    {
       "title": "Sigue a Santa Claus en vivo: recorrido en tiempo real hoy 24 de diciembre y hora a la que llega a México",
       "link": "https://expansion.mx/tecnologia/2026/12/24/recorrido-santa-claus-2026",
       "source": "Expansion MX",
@@ -92,36 +122,6 @@
       "link": "https://expansion.mx/finanzas-personales/2026/12/24/bancos-cierre-2027-fechas-sin-servicio",
       "source": "Expansion MX",
       "pub": "Thu, 24 Dec 2026 19:59:41 GMT"
-    },
-    {
-      "title": "La CRT alista nueva licitación de espectro para 5G en medio de la salida de Telefónica y la venta de AT&T",
-      "link": "https://expansion.mx/empresas/2026/12/24/crt-5g-llegue-mexico-nueva-licitacion",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 19:12:34 GMT"
-    },
-    {
-      "title": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
-      "link": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 19:09:13 GMT"
-    },
-    {
-      "title": "Prohíben la venta de los lentes de Meta por riesgos de “grabar a otros sin que se den cuenta”",
-      "link": "https://expansion.mx/tecnologia/2026/12/24/prohiben-venta-lentes-meta-paises-bajos-privacidad-multas",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 18:30:42 GMT"
-    },
-    {
-      "title": "Última oportunidad para registrar la línea telefónica; así puedes conservar tu número antes de la fecha límite",
-      "link": "https://expansion.mx/empresas/2026/12/24/ultima-oportunidad-registrar-linea-telefonica-fecha-limite",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 18:27:17 GMT"
-    },
-    {
-      "title": "¿Abren los bancos el 31 de diciembre y 1 de enero? Así operarán durante la semana de Año Nuevo en México",
-      "link": "https://expansion.mx/finanzas-personales/2026/12/24/abren-bancos-31-de-diciembre-1-enero-semana-ano-nuevo-mexico",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 17:38:31 GMT"
     }
   ]
 }
