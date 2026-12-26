@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:45:33.994203+00:00",
+  "updated": "2026-12-26T23:01:30.733175+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,18 @@
   ],
   "mexico": [
     {
+      "title": "La FAA modifica rutas de vuelos a Miami en medio de tensión entre EU y Cuba",
+      "link": "https://expansion.mx/mundo/2026/12/26/faa-modifica-vuelos-miami-tension-eu-cuba",
+      "source": "Expansion MX",
+      "pub": "Sat, 26 Dec 2026 18:59:41 GMT"
+    },
+    {
+      "title": "Turistas captan un buque militar de EU cerca de Cuba en medio de las tensiones",
+      "link": "https://expansion.mx/mundo/2026/12/26/crecen-tensiones-avistan-buque-eu-cerca-costas-cubanas",
+      "source": "Expansion MX",
+      "pub": "Sat, 26 Dec 2026 17:45:17 GMT"
+    },
+    {
       "title": "Adultos mayores tendrán más dinero en 2027 con aumento a la Pensión Bienestar, esto se sabe hasta ahora",
       "link": "https://expansion.mx/finanzas-personales/2026/12/26/adultos-mayores-mas-dinero-2027-aumento-pension-bienestar",
       "source": "Expansion MX",
@@ -110,18 +122,6 @@
       "link": "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait",
       "source": "Expansion MX",
       "pub": "Fri, 25 Dec 2026 11:55:08 GMT"
-    },
-    {
-      "title": "Sigue a Santa Claus en vivo: recorrido en tiempo real hoy 24 de diciembre y hora a la que llega a México",
-      "link": "https://expansion.mx/tecnologia/2026/12/24/recorrido-santa-claus-2026",
-      "source": "Expansion MX",
-      "pub": "Fri, 25 Dec 2026 03:46:48 GMT"
-    },
-    {
-      "title": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
-      "link": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 22:23:02 GMT"
     }
   ]
 }
