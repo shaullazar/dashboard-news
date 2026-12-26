@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:51:04.705436+00:00",
+  "updated": "2026-12-26T19:45:33.994203+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,18 @@
   ],
   "mexico": [
     {
+      "title": "Adultos mayores tendrán más dinero en 2027 con aumento a la Pensión Bienestar, esto se sabe hasta ahora",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/26/adultos-mayores-mas-dinero-2027-aumento-pension-bienestar",
+      "source": "Expansion MX",
+      "pub": "Sat, 26 Dec 2026 16:24:54 GMT"
+    },
+    {
+      "title": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
+      "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
+      "source": "Expansion MX",
+      "pub": "Sat, 26 Dec 2026 15:30:30 GMT"
+    },
+    {
       "title": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
       "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
       "source": "Expansion MX",
@@ -110,18 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
       "source": "Expansion MX",
       "pub": "Thu, 24 Dec 2026 22:23:02 GMT"
-    },
-    {
-      "title": "¿Cómo activar la tarjeta TENGO! y dónde usarla?",
-      "link": "https://expansion.mx/bespoke-ad/2026/12/24/como-activar-tarjeta-tengo-y-donde-usarla",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 20:43:12 GMT"
-    },
-    {
-      "title": "Realme 16 Pro 5G edición Harry Potter, así es el celular ideal para ver la nueva serie del mundo mágico",
-      "link": "https://expansion.mx/tecnologia/2026/12/24/realme-16-pro-edicion-harry-potter-caracteristicas-serie-hbo",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 20:00:40 GMT"
     }
   ]
 }
