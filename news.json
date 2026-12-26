@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:01:26.333204+00:00",
+  "updated": "2026-12-26T09:34:54.724068+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,12 @@
   ],
   "mexico": [
     {
+      "title": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
+      "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
+      "source": "Expansion MX",
+      "pub": "Fri, 25 Dec 2026 19:08:28 GMT"
+    },
+    {
       "title": "Pensión IMSS 2027: el primer depósito será el 4 de enero, cuánto recibirán y el aumento para jubilados bajo la Ley 73",
       "link": "https://expansion.mx/finanzas-personales/2026/12/25/pension-imss-2027-enero-cuanto-recibiran-aumento-ley-73",
       "source": "Expansion MX",
@@ -116,12 +122,6 @@
       "link": "https://expansion.mx/tecnologia/2026/12/24/realme-16-pro-edicion-harry-potter-caracteristicas-serie-hbo",
       "source": "Expansion MX",
       "pub": "Thu, 24 Dec 2026 20:00:40 GMT"
-    },
-    {
-      "title": "Los bancos tendrán 11 días de cierre en 2027 y estas son las fechas sin servicio",
-      "link": "https://expansion.mx/finanzas-personales/2026/12/24/bancos-cierre-2027-fechas-sin-servicio",
-      "source": "Expansion MX",
-      "pub": "Thu, 24 Dec 2026 19:59:41 GMT"
     }
   ]
 }
