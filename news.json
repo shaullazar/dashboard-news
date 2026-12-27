@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:01:30.733175+00:00",
+  "updated": "2026-12-27T02:21:52.992791+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,24 @@
   ],
   "mexico": [
     {
+      "title": "\"No habrá rendición ni sorpresas\", afirma Díaz-Canel tras intensificación de cercos militares de EU a la isla",
+      "link": "https://expansion.mx/mundo/2026/12/26/que-responde-presidente-cuba-diaz-canel-a-eu-donald-trump",
+      "source": "Expansion MX",
+      "pub": "Sat, 26 Dec 2026 23:59:15 GMT"
+    },
+    {
+      "title": "EU despliega 20 aviones en Florida y República Dominicana frena un cargamento de diésel para Cuba",
+      "link": "https://expansion.mx/mundo/2026/12/26/eu-despliega-20-aviones-en-florida-y-republica-dominicana-frena-un-cargamento-de-diesel-para-cuba",
+      "source": "Expansion MX",
+      "pub": "Sat, 26 Dec 2026 22:51:30 GMT"
+    },
+    {
+      "title": "El mapa de vuelos cambiará en 2027 con Aeroméxico, Volaris, Viva y Mexicana preparan nuevas rutas",
+      "link": "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana",
+      "source": "Expansion MX",
+      "pub": "Sat, 26 Dec 2026 20:06:49 GMT"
+    },
+    {
       "title": "La FAA modifica rutas de vuelos a Miami en medio de tensión entre EU y Cuba",
       "link": "https://expansion.mx/mundo/2026/12/26/faa-modifica-vuelos-miami-tension-eu-cuba",
       "source": "Expansion MX",
@@ -104,24 +122,6 @@
       "link": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
       "source": "Expansion MX",
       "pub": "Fri, 25 Dec 2026 17:32:30 GMT"
-    },
-    {
-      "title": "Nueve gadgets que no necesitas, pero que agradecerás tener en 2027",
-      "link": "https://expansion.mx/tecnologia/2026/12/25/gadgets-para-autorregalarte-2027",
-      "source": "Expansion MX",
-      "pub": "Fri, 25 Dec 2026 14:00:56 GMT"
-    },
-    {
-      "title": "Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
-      "link": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
-      "source": "Expansion MX",
-      "pub": "Fri, 25 Dec 2026 14:00:50 GMT"
-    },
-    {
-      "title": "El registro telefónico redujo la portabilidad numérica, pero benefició a Telcel y Bait",
-      "link": "https://expansion.mx/empresas/2026/12/25/registro-telefonico-redujo-portabilidad-telcel-bait",
-      "source": "Expansion MX",
-      "pub": "Fri, 25 Dec 2026 11:55:08 GMT"
     }
   ]
 }
