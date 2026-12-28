@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:47:53.003702+00:00",
+  "updated": "2026-12-28T03:23:18.650002+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,24 @@
   ],
   "mexico": [
     {
+      "title": "El momento en el que Cuba y Estados Unidos se hicieron rivales: la historia del bloqueo y su relación",
+      "link": "https://expansion.mx/mundo/2026/12/27/cuba-y-estados-unidos-historia-del-bloqueo-y-su-relacion",
+      "source": "Expansion MX",
+      "pub": "Sun, 27 Dec 2026 22:07:54 GMT"
+    },
+    {
+      "title": "Ahorro voluntario en las Afores choca con brecha salarial y educativa, dice Consar",
+      "link": "https://expansion.mx/economia/2026/12/27/ahorro-voluntario-en-las-afores-choca-con-brecha-salarial-y-educativa-informo-la-consar",
+      "source": "Expansion MX",
+      "pub": "Sun, 27 Dec 2026 20:00:29 GMT"
+    },
+    {
+      "title": "La Comunidad del Caribe se ofrece como mediadora entre Cuba y Estados Unidos",
+      "link": "https://expansion.mx/mundo/2026/12/27/caricom-se-ofrece-como-mediadora-entre-cuba-y-estados-unidos",
+      "source": "Expansion MX",
+      "pub": "Sun, 27 Dec 2026 18:35:32 GMT"
+    },
+    {
       "title": "\"No habrá rendición ni sorpresas\", afirma Díaz-Canel tras intensificación de cercos militares de EU a la isla",
       "link": "https://expansion.mx/mundo/2026/12/26/que-responde-presidente-cuba-diaz-canel-a-eu-donald-trump",
       "source": "Expansion MX",
@@ -104,24 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
       "source": "Expansion MX",
       "pub": "Sat, 26 Dec 2026 15:30:30 GMT"
-    },
-    {
-      "title": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
-      "link": "https://expansion.mx/empresas/2026/12/25/bait-construira-antenas-cfe-telefonia-amenaza-neutralidad-altan",
-      "source": "Expansion MX",
-      "pub": "Fri, 25 Dec 2026 19:08:28 GMT"
-    },
-    {
-      "title": "Pensión IMSS 2027: el primer depósito será el 4 de enero, cuánto recibirán y el aumento para jubilados bajo la Ley 73",
-      "link": "https://expansion.mx/finanzas-personales/2026/12/25/pension-imss-2027-enero-cuanto-recibiran-aumento-ley-73",
-      "source": "Expansion MX",
-      "pub": "Fri, 25 Dec 2026 18:43:07 GMT"
-    },
-    {
-      "title": "Horario de Sam’s Club y Costco el 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
-      "link": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
-      "source": "Expansion MX",
-      "pub": "Fri, 25 Dec 2026 17:32:30 GMT"
     }
   ]
 }
