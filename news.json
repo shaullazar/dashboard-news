@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:49:25.366986+00:00",
+  "updated": "2026-12-29T04:01:46.881291+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,18 @@
   ],
   "mexico": [
     {
+      "title": "El ASUS ROG Xbox Ally X20 Bundle es una consola que no olvida las bases del Game Boy cuando se crearon las portátiles",
+      "link": "https://expansion.mx/tecnologia/2026/12/28/asus-rog-xbox-ally-x20-bundle-resena",
+      "source": "Expansion MX",
+      "pub": "Mon, 28 Dec 2026 21:20:03 GMT"
+    },
+    {
+      "title": "¿Cuándo pagan la pensión del IMSS de enero de 2027? Estas son las 12 fechas de depósito para todo el año",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/28/cuando-pagan-la-pension-del-imss-de-enero-2027",
+      "source": "Expansion MX",
+      "pub": "Mon, 28 Dec 2026 20:55:35 GMT"
+    },
+    {
       "title": "Maíz, plástico e inteligencia artificial, ¿cómo decide AMMI dónde invertir?",
       "link": "https://expansion.mx/bespoke-ad/2026/12/28/maiz-plastico-e-inteligencia-artificial-como-decide-ammi-donde-invertir",
       "source": "Expansion MX",
@@ -110,18 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/28/subsidios-gasolinas-costo-80000-millones-2026-2027",
       "source": "Expansion MX",
       "pub": "Mon, 28 Dec 2026 16:23:19 GMT"
-    },
-    {
-      "title": "Trump justifica el ataque a Cuba por un supuesto arsenal de misiles, drones y torpedos que, dice, amenazaba a EU",
-      "link": "https://expansion.mx/mundo/2026/12/28/trump-justifica-ataque-militar-contra-cuba",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 15:36:42 GMT"
-    },
-    {
-      "title": "El ataque de Estados Unidos a Cuba dispara la volatilidad en los mercados",
-      "link": "https://expansion.mx/mercados/2026/12/28/ataque-estados-unidos-cuba-dispara-volatilidad-mercados",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 15:30:46 GMT"
     }
   ]
 }
