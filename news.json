@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:01:46.881291+00:00",
+  "updated": "2026-12-29T12:10:27.575833+00:00",
   "colombia": [
     {
       "title": "Brazilian-founded CodeJobs launches AI English tutor as Colombia chases digital talent",
@@ -64,6 +64,48 @@
   ],
   "mexico": [
     {
+      "title": "El gobierno extiende un año más el IVA de 8% en fronteras norte y sur",
+      "link": "https://expansion.mx/economia/2026/12/28/iva-8-frontera-sur-norte-2027-decreto-dof",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 02:33:41 GMT"
+    },
+    {
+      "title": "Especuladores reducen su exposición al peso a mínimos de casi cuatro años",
+      "link": "https://expansion.mx/mercados/2026/12/28/peso-mexicano-pierde-encanto-ante-especuladores",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 00:16:21 GMT"
+    },
+    {
+      "title": "Las empresas sortearán el reto de comprobar operaciones al SAT en 2027",
+      "link": "https://expansion.mx/economia/2026/12/28/empresas-sat-declaracion-2026-materialidad",
+      "source": "Expansion MX",
+      "pub": "Mon, 28 Dec 2026 23:21:35 GMT"
+    },
+    {
+      "title": "“Aquí no se rinde nadie”: Díaz-Canel responde a Trump tras el bombardeo y rechaza negociar bajo amenazas de EU",
+      "link": "https://expansion.mx/mundo/2026/12/28/diaz-canel-desafia-a-trump-tras-ataque-de-eu-a-cuba",
+      "source": "Expansion MX",
+      "pub": "Mon, 28 Dec 2026 22:50:41 GMT"
+    },
+    {
+      "title": "Muere Ana Gabriela, esposa del futbolista mexicano Julián Quiñones, informan la FMF y el Al Qadsiah",
+      "link": "https://expansion.mx/tendencias/2026/12/28/muere-ana-gabriela-esposa-de-julian-quinones",
+      "source": "Expansion MX",
+      "pub": "Mon, 28 Dec 2026 22:41:33 GMT"
+    },
+    {
+      "title": "El caso Nvidia escala en Singapur con acusaciones por delitos financieros",
+      "link": "https://expansion.mx/tecnologia/2026/12/28/singapur-megaspeed-delitos-financieros-escandalo-nvidia",
+      "source": "Expansion MX",
+      "pub": "Mon, 28 Dec 2026 22:20:45 GMT"
+    },
+    {
+      "title": "Ataque de EU agrava la crisis de Cuba; PIB caerá hasta 11.5% en 2026",
+      "link": "https://expansion.mx/economia/2026/12/28/ataque-de-eu-agrava-la-crisis-de-cuba-pib-caera-hasta-11-5-en-2026",
+      "source": "Expansion MX",
+      "pub": "Mon, 28 Dec 2026 22:00:21 GMT"
+    },
+    {
       "title": "El ASUS ROG Xbox Ally X20 Bundle es una consola que no olvida las bases del Game Boy cuando se crearon las portátiles",
       "link": "https://expansion.mx/tecnologia/2026/12/28/asus-rog-xbox-ally-x20-bundle-resena",
       "source": "Expansion MX",
@@ -80,48 +122,6 @@
       "link": "https://expansion.mx/bespoke-ad/2026/12/28/maiz-plastico-e-inteligencia-artificial-como-decide-ammi-donde-invertir",
       "source": "Expansion MX",
       "pub": "Mon, 28 Dec 2026 20:10:04 GMT"
-    },
-    {
-      "title": "De Fidel Castro a sus herederos: la familia mantiene su influencia en la política de Cuba y los negocios de la isla",
-      "link": "https://expansion.mx/mundo/2026/12/28/familia-castro-mantiene-influencia-en-cuba-y-gaesa",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 19:55:30 GMT"
-    },
-    {
-      "title": "¿Guantánamo es de Cuba o de Estados Unidos? La disputa por la base naval que Washington controla desde 1903",
-      "link": "https://expansion.mx/mundo/2026/12/28/guantanamo-es-de-cuba-o-de-estados-unidos",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 19:29:04 GMT"
-    },
-    {
-      "title": "De Sheinbaum a la BBC, la IA fabrica una realidad paralela sobre Cuba",
-      "link": "https://expansion.mx/tecnologia/2026/12/28/inteligencia-artificial-deepfakes-noticias-falsas-cuba",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "title": "¿Cuándo deja Trump de ser presidente de EU? Le faltan menos de 1,000 días para que salga de la Casa Blanca",
-      "link": "https://expansion.mx/mundo/2026/12/28/donald-trump-cuando-termina-presidente-estados-unidos",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 17:51:05 GMT"
-    },
-    {
-      "title": "BMW ve fecha de caducidad para los híbridos enchufables conforme sus eléctricos alcanzan 900 km de autonomía",
-      "link": "https://expansion.mx/empresas/2026/12/28/bmw-electricos-desplazaran-hibridos-enchufables-mexico",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 17:50:26 GMT"
-    },
-    {
-      "title": "¿Qué está pasando en Cuba y por qué Trump atacó la isla tras casi 70 años de conflicto con Estados Unidos?",
-      "link": "https://expansion.mx/mundo/2026/12/28/que-esta-pasando-en-cuba-y-por-que-trump-ataco-la-isla",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 17:28:38 GMT"
-    },
-    {
-      "title": "Los subsidios a gasolinas cuestan 80,000 millones al erario, el gobierno descarta incentivos extras al IEPS",
-      "link": "https://expansion.mx/economia/2026/12/28/subsidios-gasolinas-costo-80000-millones-2026-2027",
-      "source": "Expansion MX",
-      "pub": "Mon, 28 Dec 2026 16:23:19 GMT"
     }
   ]
 }
