@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-30T15:30:07.181729+00:00",
+  "updated": "2026-12-30T21:34:06.030571+00:00",
   "colombia": [
+    {
+      "title": "After U.S. strikes on Cuba, Colombia asks where the ELN’s leaders will go",
+      "link": "https://thebogotapost.com/after-u-s-strikes-on-cuba-colombia-asks-where-the-elns-leaders-will-go/56949/",
+      "source": "The Bogota Post",
+      "pub": "Wed, 30 Dec 2026 17:14:25 +0000"
+    },
     {
       "title": "Colombia’s De La Espriella ‘applauds’ U.S. military intervention in Cuba",
       "link": "https://thebogotapost.com/colombias-de-la-espriella-applauds-u-s-military-intervention-in-cuba/56945/",
@@ -54,21 +60,9 @@
       "link": "https://thebogotapost.com/megaprisons-in-colombia-can-they-fix-a-long-ailing-prison-system/56895/",
       "source": "The Bogota Post",
       "pub": "Mon, 16 Nov 2026 17:14:51 +0000"
-    },
-    {
-      "title": "Mike Hoey spotlights Colombia’s tech scale-up opportunity at Horasis Global Summit 2026",
-      "link": "https://thebogotapost.com/mike-hoey-spotlights-colombias-tech-scale-up-opportunity-at-horasis-global-summit-2026/56887/",
-      "source": "The Bogota Post",
-      "pub": "Fri, 13 Nov 2026 15:04:27 +0000"
     }
   ],
   "mexico": [
-    {
-      "title": "México pone orden en su industria exportadora para evitar sospechas de Estados Unidos",
-      "link": "https://expansion.mx/economia/2026/12/30/mexico-immex-4-0-presion-estados-unidos",
-      "source": "Expansion MX",
-      "pub": "Wed, 30 Dec 2026 11:50:08 GMT"
-    },
     {
       "title": "¿Cuánto pagarás de ISR en 2027? Hacienda publica las tablas por nivel de ingresos",
       "link": "https://expansion.mx/finanzas-personales/2026/12/29/isr-2027-pagos-provisionales-personas-fisicas",
@@ -122,6 +116,12 @@
       "link": "https://expansion.mx/empresas/2026/12/29/dos-estandares-carga-autos-electricos-mexico-gbt-nacs-2027",
       "source": "Expansion MX",
       "pub": "Tue, 29 Dec 2026 18:52:14 GMT"
+    },
+    {
+      "title": "La conectividad aérea incentiva la competitividad del norte de México",
+      "link": "https://expansion.mx/empresas/2026/12/29/la-conectividad-aerea-incentiva-la-competitividad-del-norte-de-mexico",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 18:50:43 GMT"
     }
   ]
 }
