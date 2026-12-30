@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:53:21.868791+00:00",
+  "updated": "2026-12-30T00:58:15.457790+00:00",
   "colombia": [
     {
       "title": "Colombia’s De La Espriella ‘applauds’ U.S. military intervention in Cuba",
@@ -64,13 +64,49 @@
   ],
   "mexico": [
     {
+      "title": "El mundo habla de Cuba, pero la brecha digital limita las voces de sus ciudadanos",
+      "link": "https://expansion.mx/tecnologia/2026/12/29/como-funciona-internet-cuba-costos-restricciones",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 23:00:16 GMT"
+    },
+    {
+      "title": "¿Qué separa a unos buenos audífonos de unos excelentes? Puse a prueba dos modelos de Anker",
+      "link": "https://expansion.mx/tecnologia/2026/12/29/soundcore-c50i-vs-aeroclip-2-diferencias-precio-resena",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 22:16:23 GMT"
+    },
+    {
+      "title": "Pemex enfrenta más de 20 incidentes en 2026 y aumenta 106% su índice de gravedad",
+      "link": "https://expansion.mx/empresas/2026/12/29/pemex-accidentes-derrames-incendios-2026",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 22:06:48 GMT"
+    },
+    {
+      "title": "El oro falla como refugio en 2026, pero se anticipa una recuperación en 2027",
+      "link": "https://expansion.mx/mercados/2026/12/29/precio-oro-2027-pronostico-perspectiva",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 21:50:25 GMT"
+    },
+    {
+      "title": "Contribuyentes esperan de 1 a 10 días para una cita con el SAT",
+      "link": "https://expansion.mx/economia/2026/12/29/sat-tiempo-espera-cita-2026",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 21:21:49 GMT"
+    },
+    {
+      "title": "Trump enfrenta condenas en la ONU por atacar Cuba; México y Brasil lo rechazan, mientras Milei respalda la ofensiva",
+      "link": "https://expansion.mx/mundo/2026/12/29/trump-ataque-cuba-condenas-onu-division-america-latina",
+      "source": "Expansion MX",
+      "pub": "Tue, 29 Dec 2026 20:08:06 GMT"
+    },
+    {
       "title": "El Congreso de EU llama a Musk, Zuckerberg y Altman para poner límites a la IA",
       "link": "https://expansion.mx/tecnologia/2026/12/29/musk-zuckerberg-altman-congreso-eu-regulacion-ia",
       "source": "Expansion MX",
       "pub": "Tue, 29 Dec 2026 19:00:06 GMT"
     },
     {
-      "title": "Los fabricantes de autos eléctricos dejarán atrás cuatro tipos de conectores y apuntan a dos estándares a partir de 2027",
+      "title": "Los fabricantes de autos eléctricos dejarán atrás cuatro tipos de cargadores y apuntan a dos estándares a partir de 2027",
       "link": "https://expansion.mx/empresas/2026/12/29/dos-estandares-carga-autos-electricos-mexico-gbt-nacs-2027",
       "source": "Expansion MX",
       "pub": "Tue, 29 Dec 2026 18:52:14 GMT"
@@ -86,42 +122,6 @@
       "link": "https://expansion.mx/finanzas-personales/2026/12/29/calendario-pagos-pension-imss-fecha-deposito-enero-2027",
       "source": "Expansion MX",
       "pub": "Tue, 29 Dec 2026 18:40:35 GMT"
-    },
-    {
-      "title": "PlayStation podrá utilizar tus datos de juego para entrenar su IA",
-      "link": "https://expansion.mx/tecnologia/2026/12/29/playstation-sony-datos-personales-entrenamiento-ia",
-      "source": "Expansion MX",
-      "pub": "Tue, 29 Dec 2026 17:01:13 GMT"
-    },
-    {
-      "title": "El papa León XIV desafía las reglas del Vaticano con Max, el cachorro chow chow que ahora vive en su residencia",
-      "link": "https://expansion.mx/mundo/2026/12/29/papa-leon-xiv-recibe-perro-chow-chow-en-el-vaticano",
-      "source": "Expansion MX",
-      "pub": "Tue, 29 Dec 2026 16:32:06 GMT"
-    },
-    {
-      "title": "El tren de José Cuervo dejará de operar en 2027",
-      "link": "https://expansion.mx/empresas/2026/12/29/tren-jose-cuervo-express-termina-recorridos-2027",
-      "source": "Expansion MX",
-      "pub": "Tue, 29 Dec 2026 16:04:45 GMT"
-    },
-    {
-      "title": "Tomás Milmo reúne 85.97% del capital de Controladora Axtel con su oferta",
-      "link": "https://expansion.mx/empresas/2026/12/29/tomas-milmo-avanza-regreso-control-axtel-4-tech-plus",
-      "source": "Expansion MX",
-      "pub": "Tue, 29 Dec 2026 14:47:59 GMT"
-    },
-    {
-      "title": "Trump ataca Cuba, Díaz-Canel promete no rendirse y crece la tensión: esto ha pasado tras el bombardeo a La Habana",
-      "link": "https://expansion.mx/mundo/2026/12/29/trump-amenaza-con-mas-ataques-contra-cuba-tras-bombardeo",
-      "source": "Expansion MX",
-      "pub": "Tue, 29 Dec 2026 14:04:11 GMT"
-    },
-    {
-      "title": "La ciberseguridad en la agenda del CEO",
-      "link": "https://expansion.mx/opinion/2026/12/29/ciberseguridad-agenda-ceo-opinion",
-      "source": "Expansion MX",
-      "pub": "Tue, 29 Dec 2026 13:07:45 GMT"
     }
   ]
 }
