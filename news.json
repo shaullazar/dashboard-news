@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:39:53.622179+00:00",
+  "updated": "2026-12-31T16:43:55.535068+00:00",
   "colombia": [
     {
       "title": "After U.S. strikes on Cuba, Colombia asks where the ELN’s leaders will go",
@@ -64,6 +64,30 @@
   ],
   "mexico": [
     {
+      "title": "El gasto público queda a más de 493,000 millones por debajo de lo aprobado, en el penúltimo mes de 2026",
+      "link": "https://expansion.mx/economia/2026/12/30/gasto-publico-abajo-aprobado-noviembre-2026-shcp",
+      "source": "Expansion MX",
+      "pub": "Thu, 31 Dec 2026 01:01:56 GMT"
+    },
+    {
+      "title": "Tomás Milmo recupera el control de Axtel y prepara una nueva etapa enfocada en conectividad y soluciones de IA",
+      "link": "https://expansion.mx/empresas/2026/12/30/tomas-milmo-recupera-control-axtel-95-por-ciento-capital",
+      "source": "Expansion MX",
+      "pub": "Wed, 30 Dec 2026 23:48:09 GMT"
+    },
+    {
+      "title": "Si rentas una propiedad, el SAT puede multarte con más de un millón de pesos por cobrar en efectivo desde este monto",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/30/multa-del-sat-por-cobrar-rentas-efectivo",
+      "source": "Expansion MX",
+      "pub": "Wed, 30 Dec 2026 22:32:11 GMT"
+    },
+    {
+      "title": "Ciberataques por encargo y agentes de IA que hacen el trabajo sucio de los hackers, así serán los ataques en 2027",
+      "link": "https://expansion.mx/tecnologia/2026/12/30/ciberataques-2027-agentes-inteligencia-artificial",
+      "source": "Expansion MX",
+      "pub": "Wed, 30 Dec 2026 22:00:50 GMT"
+    },
+    {
       "title": "Las 12 uvas de Año Nuevo esconden un negocio millonario: estas son las empresas que las cultivan y venden en México",
       "link": "https://expansion.mx/empresas/2026/12/30/empresas-detras-de-las-12-uvas-de-ano-nuevo-mexico",
       "source": "Expansion MX",
@@ -98,30 +122,6 @@
       "link": "https://expansion.mx/empresas/2026/12/30/holman-rentabilizar-compra-ariza-contrato-regional-flotillas",
       "source": "Expansion MX",
       "pub": "Wed, 30 Dec 2026 18:28:00 GMT"
-    },
-    {
-      "title": "Anthropic recopiló datos de las computadoras de sus usuarios de Claude",
-      "link": "https://expansion.mx/tecnologia/2026/12/30/claude-desktop-recopilacion-datos-usuarios",
-      "source": "Expansion MX",
-      "pub": "Wed, 30 Dec 2026 18:26:56 GMT"
-    },
-    {
-      "title": "México cierra 2026 con mejores números, pero sin recuperar la confianza empresarial",
-      "link": "https://expansion.mx/economia/2026/12/30/mexico-recuperacion-economica-confianza-empresarial-coparmex",
-      "source": "Expansion MX",
-      "pub": "Wed, 30 Dec 2026 18:04:42 GMT"
-    },
-    {
-      "title": "Peso mexicano cae a 20.03 por dólar; la Fed y Google inquietan a los mercados",
-      "link": "https://expansion.mx/mercados/2026/12/30/dolar-supera-20-pesos-fed-google-mercados",
-      "source": "Expansion MX",
-      "pub": "Wed, 30 Dec 2026 16:59:40 GMT"
-    },
-    {
-      "title": "Pastelería Ideal empezó con un pequeño expendio en plena guerra y hoy esconde un negocio que alimenta al Valle de México",
-      "link": "https://expansion.mx/empresas/2026/12/30/pasteleria-ideal-historia-modelo-negocio-centenario",
-      "source": "Expansion MX",
-      "pub": "Wed, 30 Dec 2026 15:34:51 GMT"
     }
   ]
 }
