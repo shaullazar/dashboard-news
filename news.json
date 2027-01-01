@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:14:45.073817+00:00",
+  "updated": "2027-01-01T02:44:20.936015+00:00",
   "colombia": [
     {
       "title": "Year of the Tiger?: Colombia 2026",
@@ -64,6 +64,36 @@
   ],
   "mexico": [
     {
+      "title": "El peso mexicano cerró 2026 con su mayor depreciación frente al dólar desde 2024",
+      "link": "https://expansion.mx/mercados/2026/12/31/peso-mexicano-cerro-2026-mayor-derpeciacion-desde-2024",
+      "source": "Expansion MX",
+      "pub": "Thu, 31 Dec 2026 22:24:16 GMT"
+    },
+    {
+      "title": "Trump abre la puerta a menores aranceles automotrices con un guiño al T-MEC",
+      "link": "https://expansion.mx/economia/2026/12/31/trump-menores-aranceles-automotrices-tmec",
+      "source": "Expansion MX",
+      "pub": "Thu, 31 Dec 2026 22:13:40 GMT"
+    },
+    {
+      "title": "Producción de camiones crece 17%: asiáticas y estadounidenses llevan la delantera",
+      "link": "https://expansion.mx/empresas/2026/12/31/produccion-camiones-crece-mexico-asiaticas-y-estadounidenses",
+      "source": "Expansion MX",
+      "pub": "Thu, 31 Dec 2026 20:22:47 GMT"
+    },
+    {
+      "title": "El SAT pone nueva fecha para multar por no activar el Buzón Tributario; la sanción llegará hasta los 13,010 pesos",
+      "link": "https://expansion.mx/finanzas-personales/2026/12/31/sat-aplaza-multas-buzon-tributario-hasta-2028",
+      "source": "Expansion MX",
+      "pub": "Thu, 31 Dec 2026 20:13:36 GMT"
+    },
+    {
+      "title": "Los ‘bestsellers’ de 2027 ya no nacen en librerías: los elige TikTok y la IA",
+      "link": "https://expansion.mx/tecnologia/2026/12/31/venta-libros-comercio-electronico-inteligencia-artificial",
+      "source": "Expansion MX",
+      "pub": "Thu, 31 Dec 2026 20:02:37 GMT"
+    },
+    {
       "title": "Cualquier auto puede incendiarse, pero apagar uno eléctrico toma más tiempo: un ingeniero explica por qué",
       "link": "https://expansion.mx/empresas/2026/12/31/cualquier-auto-puede-incendiarse-pero-apagar-uno-electrico-toma-mas-tiempo-un-ingeniero-explica-por-que",
       "source": "Expansion MX",
@@ -92,36 +122,6 @@
       "link": "https://expansion.mx/economia/2026/12/31/trump-aranceles-cobre-refinado-mexico-2027",
       "source": "Expansion MX",
       "pub": "Thu, 31 Dec 2026 15:06:57 GMT"
-    },
-    {
-      "title": "Una avalancha sepulta una aldea en el Himalaya y deja 65 muertos; las nevadas extremas complican el rescate",
-      "link": "https://expansion.mx/mundo/2026/12/31/avalancha-en-cachemira-deja-65-muertos-en-el-himalaya",
-      "source": "Expansion MX",
-      "pub": "Thu, 31 Dec 2026 14:12:11 GMT"
-    },
-    {
-      "title": "Gasolinas iniciarán 2027 sin subsidios, mientras el diésel tendrá descuento en su impuesto IEPS",
-      "link": "https://expansion.mx/economia/2026/12/31/gasolina-subsidios-ieps-impuestos-diesel-enero-2027",
-      "source": "Expansion MX",
-      "pub": "Thu, 31 Dec 2026 12:36:43 GMT"
-    },
-    {
-      "title": "El SAT se aleja de su meta de recaudación del 2026, queda a más de medio billón de distancia en noviembre",
-      "link": "https://expansion.mx/economia/2026/12/31/sat-recaudacion-se-aleja-meta-2026",
-      "source": "Expansion MX",
-      "pub": "Thu, 31 Dec 2026 11:50:13 GMT"
-    },
-    {
-      "title": "La canasta digital del streaming, música y videojuegos superará los 40,000 pesos al año",
-      "link": "https://expansion.mx/tecnologia/2026/12/31/canasta-basica-digital-2027-precios-streaming-mexico",
-      "source": "Expansion MX",
-      "pub": "Thu, 31 Dec 2026 11:50:12 GMT"
-    },
-    {
-      "title": "El gasto público queda a más de 493,000 millones por debajo de lo aprobado, en el penúltimo mes de 2026",
-      "link": "https://expansion.mx/economia/2026/12/30/gasto-publico-abajo-aprobado-noviembre-2026-shcp",
-      "source": "Expansion MX",
-      "pub": "Thu, 31 Dec 2026 01:01:56 GMT"
     }
   ]
 }
