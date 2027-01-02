@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:34:08.326601+00:00",
+  "updated": "2027-01-02T03:38:46.532486+00:00",
   "colombia": [
     {
       "title": "Year of the Tiger?: Colombia 2026",
@@ -64,6 +64,18 @@
   ],
   "mexico": [
     {
+      "title": "Explosiones sacuden Irán tras nuevos ataques de EU e Israel",
+      "link": "https://expansion.mx/mundo/2027/01/01/estados-unidos-israel-ataques-iran-enero-2027",
+      "source": "Expansion MX",
+      "pub": "Fri, 01 Jan 2027 23:29:05 GMT"
+    },
+    {
+      "title": "Cuba reconoce que tenía decenas de drones en la fábrica bombardeada por EU, pero niega que fueran ofensivos",
+      "link": "https://expansion.mx/mundo/2027/01/01/cuba-drones-bombardeo-eu-informe-inteligencia",
+      "source": "Expansion MX",
+      "pub": "Fri, 01 Jan 2027 21:04:51 GMT"
+    },
+    {
       "title": "Raúl Castro afirma que Cuba vencerá \"todos los obstáculos\", en primer mensaje tras ataque de EU",
       "link": "https://expansion.mx/mundo/2027/01/01/raul-castro-rompe-silencio-ataque-estados-unidos-cuba",
       "source": "Expansion MX",
@@ -104,18 +116,6 @@
       "link": "https://expansion.mx/tecnologia/2026/12/31/venta-libros-comercio-electronico-inteligencia-artificial",
       "source": "Expansion MX",
       "pub": "Thu, 31 Dec 2026 20:02:37 GMT"
-    },
-    {
-      "title": "Cualquier auto puede incendiarse, pero apagar uno eléctrico toma más tiempo: un ingeniero explica por qué",
-      "link": "https://expansion.mx/empresas/2026/12/31/cualquier-auto-puede-incendiarse-pero-apagar-uno-electrico-toma-mas-tiempo-un-ingeniero-explica-por-que",
-      "source": "Expansion MX",
-      "pub": "Thu, 31 Dec 2026 17:22:11 GMT"
-    },
-    {
-      "title": "Con una firma, Trump le cierra las puertas de EU a los autos chinos hasta 2042 y desata un nuevo choque con Pekín",
-      "link": "https://expansion.mx/empresas/2026/12/31/trump-firma-ley-prohibe-autos-chinos-en-eu-hasta-2042",
-      "source": "Expansion MX",
-      "pub": "Thu, 31 Dec 2026 17:16:10 GMT"
     }
   ]
 }
