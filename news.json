@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:38:46.532486+00:00",
+  "updated": "2027-01-02T10:47:01.278063+00:00",
   "colombia": [
     {
       "title": "Year of the Tiger?: Colombia 2026",
@@ -64,7 +64,13 @@
   ],
   "mexico": [
     {
-      "title": "Explosiones sacuden Irán tras nuevos ataques de EU e Israel",
+      "title": "EU se prepara para un posible segundo ataque contra Cuba: WSJ",
+      "link": "https://expansion.mx/mundo/2027/01/01/estados-unidos-prepara-segundo-ataque-cuba-wsj",
+      "source": "Expansion MX",
+      "pub": "Sat, 02 Jan 2027 00:00:06 GMT"
+    },
+    {
+      "title": "EU e Israel lanzan una nueva ola de ataques contra Irán",
       "link": "https://expansion.mx/mundo/2027/01/01/estados-unidos-israel-ataques-iran-enero-2027",
       "source": "Expansion MX",
       "pub": "Fri, 01 Jan 2027 23:29:05 GMT"
